@@ -1,0 +1,147 @@
+{
+  "info_data": {
+    "vocab": 340,
+    "train_seq": 2520,
+    "val_seq": 675,
+    "maxlen": 11
+  },
+  "metrik": {
+    "SimpleRNN": {
+      "parameter": 90324,
+      "epoch_terbaik": 9,
+      "train_loss": 1.1244715452194214,
+      "val_loss": 2.52974009513855,
+      "train_acc": 0.5908730030059814,
+      "val_acc": 0.44592592120170593,
+      "val_top5": 0.7644444704055786,
+      "perplexity_val": 12.550243843356377,
+      "val_acc_alami": 0.10798121988773346,
+      "val_top5_alami": 0.2582159638404846
+    },
+    "LSTM": {
+      "parameter": 164436,
+      "epoch_terbaik": 14,
+      "train_loss": 1.1706265211105347,
+      "val_loss": 2.64730167388916,
+      "train_acc": 0.579365074634552,
+      "val_acc": 0.4681481420993805,
+      "val_top5": 0.7792592644691467,
+      "perplexity_val": 14.11589791453188,
+      "val_acc_alami": 0.15023474395275116,
+      "val_top5_alami": 0.30985915660858154
+    },
+    "GRU": {
+      "parameter": 140116,
+      "epoch_terbaik": 9,
+      "train_loss": 1.1280015707015991,
+      "val_loss": 2.5698328018188477,
+      "train_acc": 0.5734127163887024,
+      "val_acc": 0.46666666865348816,
+      "val_top5": 0.765925943851471,
+      "perplexity_val": 13.063640041471675,
+      "val_acc_alami": 0.1267605572938919,
+      "val_top5_alami": 0.2582159638404846
+    }
+  },
+  "model_terbaik": "SimpleRNN",
+  "generasi": {
+    "pendidikan adalah kunci untuk": {
+      "SimpleRNN": "pendidikan adalah kunci untuk mencapai kesuksesan dalam hidup sehat dan bugar pintar",
+      "LSTM": "pendidikan adalah kunci untuk mencapai kesuksesan dalam hidup sehat dan beragam orang",
+      "GRU": "pendidikan adalah kunci untuk mencapai kesuksesan orang yang sangat indah dan beragam"
+    },
+    "makan makanan bergizi setiap": {
+      "SimpleRNN": "makan makanan bergizi setiap hari yang menjaga tubuh tetap sehat bekerja di",
+      "LSTM": "makan makanan bergizi setiap hari baik setiap hari baik bagi baik di",
+      "GRU": "makan makanan bergizi setiap hari minggu menghidupi orang yang cerah indah akan"
+    },
+    "teknologi informasi berkembang": {
+      "SimpleRNN": "teknologi informasi berkembang akan membuat kita menuju oleh yang baik bagi",
+      "LSTM": "teknologi informasi berkembang sangat beragam dan menyinari seluruh seluruh masyarakat orang",
+      "GRU": "teknologi informasi berkembang akan dapat membuat tubuh seluruh manusia sehat dan"
+    },
+    "menjaga kelestarian alam adalah": {
+      "SimpleRNN": "menjaga kelestarian alam adalah tugas kita bersama untuk masa depan yang cerah",
+      "LSTM": "menjaga kelestarian alam adalah tugas kita bersama yang baik bagi beragam orang",
+      "GRU": "menjaga kelestarian alam adalah tugas kita bersama untuk masa depan yang cerah"
+    },
+    "pagi hari matahari": {
+      "SimpleRNN": "pagi hari matahari terbit dari timur dan menjaga seluruh manusia sehat",
+      "LSTM": "pagi hari matahari terbit hari libur dan menyinari seluruh seluruh masyarakat",
+      "GRU": "pagi hari matahari terbit dari timur dan menyinari seluruh dunia dunia"
+    },
+    "keluarga adalah tempat": {
+      "SimpleRNN": "keluarga adalah tempat yang sangat penting dalam seluruh manusia oleh alam",
+      "LSTM": "keluarga adalah tempat yang paling untuk keluarga dan bugar orang orang",
+      "GRU": "keluarga adalah tempat yang sangat penting dalam dalam alam bangsa yang"
+    }
+  },
+  "top5": {
+    "pendidikan adalah kunci untuk": [
+      [
+        "mencapai",
+        0.3416920602321625
+      ],
+      [
+        "membangun",
+        0.23212680220603943
+      ],
+      [
+        "meraih",
+        0.18328194320201874
+      ],
+      [
+        "menjadi",
+        0.11838329583406448
+      ],
+      [
+        "banyak",
+        0.01575917936861515
+      ]
+    ],
+    "makan makanan bergizi setiap": [
+      [
+        "hari",
+        0.7347902655601501
+      ],
+      [
+        "pagi",
+        0.09842673689126968
+      ],
+      [
+        "malam",
+        0.09726130217313766
+      ],
+      [
+        "orang",
+        0.035926882177591324
+      ],
+      [
+        "sore",
+        0.008648121729493141
+      ]
+    ],
+    "belajar dengan": [
+      [
+        "tekun",
+        0.3843001425266266
+      ],
+      [
+        "sabar",
+        0.057069383561611176
+      ],
+      [
+        "sangat",
+        0.04449577257037163
+      ],
+      [
+        "gembira",
+        0.04274403303861618
+      ],
+      [
+        "sayuran",
+        0.04218212142586708
+      ]
+    ]
+  }
+}
